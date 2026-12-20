@@ -15,9 +15,9 @@ The following is a list of multi-arch (`amd64` & `arm64`) tags for each release.
 | Distro | Base Image | Rebased Image |
 | ------ | ---------- | ------------- |
 | Debian | `debian:sid` | `mbentley/debian:sid` |
-| Debian | `debian:latest`<br>`debian:trixie` | `mbentley/debian:latest`<br>`mbentley/debian:trixie` |
-| Debian | `debian:bookworm` | `mbentley/debian:bookworm` |
-| Debian | `debian/eol:bullseye` | `mbentley/debian:bullseye` |
+| Debian | `debian:latest`<br>`debian:trixie` | `mbentley/debian:latest`<br>`mbentley/debian:13`<br>`mbentley/debian:trixie` |
+| Debian | `debian:bookworm` | `mbentley/debian:12`<br>`mbentley/debian:bookworm` |
+| Debian | `debian/eol:bullseye` | `mbentley/debian:11`<br>`mbentley/debian:bullseye` |
 | Debian | `debian/eol:buster` | `mbentley/debian:buster` |
 | Debian | `debian/eol:stretch` | `mbentley/debian:stretch` |
 | Debian | `debian/eol:jessie` | `mbentley/debian:jessie` |
