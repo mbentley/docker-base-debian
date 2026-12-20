@@ -17,6 +17,11 @@ The following is a list of multi-arch (`amd64` & `arm64`) tags for each release.
 | Debian | `debian:sid` | `mbentley/debian:sid` |
 | Debian | `debian:latest`<br>`debian:trixie` | `mbentley/debian:latest`<br>`mbentley/debian:13`<br>`mbentley/debian:trixie` |
 | Debian | `debian:bookworm` | `mbentley/debian:12`<br>`mbentley/debian:bookworm` |
+
+## Archived Tags
+
+| Distro | Base Image | Rebased Image |
+| ------ | ---------- | ------------- |
 | Debian | `debian/eol:bullseye` | `mbentley/debian:11`<br>`mbentley/debian:bullseye` |
 | Debian | `debian/eol:buster` | `mbentley/debian:buster` |
 | Debian | `debian/eol:stretch` | `mbentley/debian:stretch` |
@@ -27,14 +32,14 @@ The following is a list of multi-arch (`amd64` & `arm64`) tags for each release.
 ### Debian
 
 ``` bash
-for VERSION in sid trixie bookworm bullseye
+for VERSION in sid trixie bookworm
 do
   docker build --pull --build-arg IMAGE_TAG="${VERSION}" -t "mbentley/debian:${VERSION}" -f Dockerfile .
 done
 ```
 
 ``` bash
-for VERSION in buster stretch jessie
+for VERSION in bullseye buster stretch jessie
 do
   docker build --pull --build-arg IMAGE_TAG="${VERSION}" -t "mbentley/debian:${VERSION}" -f Dockerfile.eol .
 done
